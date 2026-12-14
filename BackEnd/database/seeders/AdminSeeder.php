@@ -17,14 +17,14 @@ class AdminSeeder extends Seeder
         User::create([
             'name' => 'Admin',
             'email' => 'admin@gmail.com',
-            'password' => Hash::make('12345678'),
+            'password' => Hash::make('11111111'),
             'role' => 'admin',
         ]);
 
         User::create([
             'name' => 'Cashier',
             'email' => 'cashier@gmail.com',
-            'password' => Hash::make('12345678'),
+            'password' => Hash::make('00000000'),
             'role' => 'cashier',
         ]);
     }

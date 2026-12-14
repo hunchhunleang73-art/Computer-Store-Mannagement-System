@@ -9,8 +9,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('activity_logs', function (Blueprint $table) {
-            $table->string('module')->after('action');
-            $table->text('description')->after('module');
+            $table->string('module')->nullable()->after('action');
+            $table->text('description')->nullable()->after('module');
 
             $table->string('ip_address')
                 ->nullable()
